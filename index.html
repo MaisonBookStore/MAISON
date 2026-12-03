@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON — Bookstore</title>
+  <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>MAISON<span>.</span></h1>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="nav-actions">
+      <button onclick="showFavorites()">♡</button>
+      <button onclick="showCart()">Bag (<span id="cart-count">0</span>)</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="subtitle">THE ART OF READING</p>
+    <h2>Stories that<br><i>stay forever.</i></h2>
+    <p>
+      Discover beautiful stories, timeless classics,
+      and little worlds waiting to be explored.
+    </p>
+    <a href="#books" class="shop-btn">Explore Collection ↗</a>
+  </div>
+  <div class="hero-image">
+    <img src="bookstore.img">
+  </div>
+</section>
+
+<section class="intro" id="about">
+  <p>✦ EST. 2026 ✦</p>
+  <h2>A home for every reader.</h2>
+  <p>Every book holds a universe. Find yours at Maison.</p>
+</section>
+
+<section class="catalog" id="books">
+  <div class="section-heading">
+    <div>
+      <p class="subtitle">OUR COLLECTION</p>
+      <h2>Find your next chapter.</h2>
+    </div>
+    <input type="text" id="search" placeholder="Search books...">
+  </div>
+
+  
+
+
+
+  <div class="categories">
+    <button class="active" onclick="filterBooks('all',this)">All Books</button>
+    <button onclick="filterBooks('fiction',this)">Fiction</button>
+    <button onclick="filterBooks('fantasy',this)">Fantasy</button>
+    <button onclick="filterBooks('romance',this)">Romance</button>
+    <button onclick="filterBooks('classic',this)">Classic</button>
+  </div>
+
+  <div class="book-grid" id="book-list"></div>
+</section>
+
+<section class="quote">
+  <p>“A reader lives a thousand lives before he dies.”</p>
+  <span>— George R. R. Martin</span>
+</section>
+
+<footer>
+  <h2>MAISON.</h2>
+  <p>A little bookstore for endless stories.</p>
+  <p>© 2026 Maison Bookstore</p>
+</footer>
+
+<script src="script5.js"></script>
+</body>
+</html>
