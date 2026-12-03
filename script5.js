@@ -163,3 +163,17 @@ document.getElementById("search")
 
 renderBooks(books);
 
+function kirimWhatsApp(event) {
+        event.preventDefault();
+
+        // GANTI NOMOR WHATSAPP DI BAWAH INI (Gunakan kode negara 62 tanpa tanda + atau 0 di depan)
+        const nomorWA = "6282314562300"; 
+
+        const nama = document.getElementById("nama").value;
+        const pesan = document.getElementById("pesan").value;
+
+        const teksPesan = `Halo Admin, perkenalkan saya *${nama}*.\n\n${pesan}`;
+        const urlWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(teksPesan)}`;
+
+        window.open(urlWA, "_blank");
+    }
